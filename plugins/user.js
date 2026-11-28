@@ -1,5 +1,5 @@
 const { wabot, mode, isAdmin, formatTime, parsedJid } = require("../lib");
-const { downloadContentFromMessage } = require("baileys");
+const { downloadContentFromMessage } = require("@whiskeysockets/baileys");
 const config = require("../config");
 wabot(
   {
